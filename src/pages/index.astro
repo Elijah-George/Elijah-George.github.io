@@ -166,9 +166,7 @@ const projects = [
 
 								<h3>{project.title}</h3>
 								<p>{project.description}</p>
-								<p class="hero-description">
-									Primary Skills Used:
-								</p>
+								<p class="skills-label">Primary Skills Used:</p>
 								<ul class="skill-list">
 									{project.skills.map((skill) => (
 										<li>{skill}</li>
@@ -471,6 +469,12 @@ const projects = [
 		color: #83dcff;
 		font-size: 0.75rem;
 		font-weight: 700;
+	}
+
+	.skills-label {
+	margin: 8px 0 10px;
+	color: #6ed4ff;
+	font-size: 1rem;
 	}
 
 	.skill-list {
